@@ -1,0 +1,54 @@
+{
+  "id": "6c6b43dc-2c75-4f48-b54b-2638f95fce87",
+  "name": "recipeRequest",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "recipeRequest",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "9bbee52b-798e-4cb6-9986-9ddea6a500bb",
+          "name": "recipe",
+          "required": true,
+          "dataType": "@recipe",
+          "value": "$recipe",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        },
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en-gb",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

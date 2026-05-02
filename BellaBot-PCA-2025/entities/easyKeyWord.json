@@ -1,0 +1,9 @@
+{
+  "id": "77954b55-4414-40f2-9629-78abb8c0c467",
+  "name": "easyKeyWord",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

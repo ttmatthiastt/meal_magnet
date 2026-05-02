@@ -1,0 +1,9 @@
+{
+  "id": "e79d4edf-b31b-4e1e-8da0-750762d1980d",
+  "name": "dietaryRestriction",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

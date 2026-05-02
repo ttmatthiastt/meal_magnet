@@ -1,0 +1,54 @@
+{
+  "id": "d4b5de2c-5e83-4add-989e-ce5481f74fc5",
+  "name": "deleteParameter",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "deleteParameter",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "ed5ea1c1-e3dc-4c73-a01d-49f856c2646e",
+          "name": "filterType",
+          "required": true,
+          "dataType": "@filterType",
+          "value": "$filterType",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        },
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en-gb",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

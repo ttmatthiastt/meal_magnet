@@ -1,0 +1,9 @@
+{
+  "id": "b7ee765e-4147-4421-8c37-ff26f75645d2",
+  "name": "shortTimeKeyWord",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

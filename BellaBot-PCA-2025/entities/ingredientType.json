@@ -1,0 +1,9 @@
+{
+  "id": "2929bb52-ed9d-4ed7-8d2b-d681c80cdec6",
+  "name": "ingredientType",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

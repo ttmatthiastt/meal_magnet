@@ -1,0 +1,9 @@
+{
+  "id": "afcb813e-30a8-415c-b177-daf5a9543f40",
+  "name": "filterType",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

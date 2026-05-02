@@ -1,0 +1,416 @@
+[
+  {
+    "id": "f772c578-0f82-4c6a-911c-adc523b47d6e",
+    "data": [
+      {
+        "text": "Just show me something, I don\u0027t care.",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "3af93efe-be6c-4cb0-a155-580cae10d992",
+    "data": [
+      {
+        "text": "Just give me something random.",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0d95baae-c1de-4732-9a6a-7ddc7792a490",
+    "data": [
+      {
+        "text": "Show me a random recipe.",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "950d9f4f-e77a-4812-946e-322fdae35765",
+    "data": [
+      {
+        "text": "Give me a random recipe.",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1ebfb975-25c6-45d1-af1f-1dfcba70bddf",
+    "data": [
+      {
+        "text": "Which recipe would you recommend?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "a33d80c6-b12b-4acc-a7b7-e89bd2847092",
+    "data": [
+      {
+        "text": "Which recipe do you recommend?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "a99fd74d-5436-4eed-8781-494acba3d582",
+    "data": [
+      {
+        "text": "Which recipe do you suggest?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "18f97ce6-126a-4750-90c9-a9b73e56bbe7",
+    "data": [
+      {
+        "text": "What recipe do you suggest?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "98b07164-3135-4038-bc85-2ed55b78f4b4",
+    "data": [
+      {
+        "text": "What recipe do you recommend?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "3e92d05b-3cda-4e0d-b4a6-fffb667d6fd9",
+    "data": [
+      {
+        "text": "What recipe would you suggest?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "973d0cf3-e095-4af9-990e-2c2b1f2ac745",
+    "data": [
+      {
+        "text": "What recipe would you recommend?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "40a367ad-a35d-4e84-83f3-04e5cdbcb46a",
+    "data": [
+      {
+        "text": "Can you give me a recommendation?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "4f4e37ef-a7b7-4b16-beee-f28959ea9763",
+    "data": [
+      {
+        "text": "Can you give me some recommendations?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1f0e08c2-d5f4-4524-901a-9a6d9c18d9a8",
+    "data": [
+      {
+        "text": "A suggestion would be nice",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f27cad25-b5ff-4c22-9e0d-f68e8567e827",
+    "data": [
+      {
+        "text": "A recommendation would be cool!",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "d40fbfc6-b57b-43e7-9755-64d655068413",
+    "data": [
+      {
+        "text": "Any recommendations?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "fdad33cf-0864-453c-8cb4-45087392657b",
+    "data": [
+      {
+        "text": "Any suggestions?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "24161b3e-ead8-4d1f-9144-4ebbc59fde12",
+    "data": [
+      {
+        "text": "Which recipe would you prefer?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f0576276-147d-4f5a-b00f-065b2237a460",
+    "data": [
+      {
+        "text": "Which recipe do you prefer?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ef6a21ad-3e2f-435f-8bae-9e8648f0c1c9",
+    "data": [
+      {
+        "text": "Do you have a certain recommendation?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ab8dfd88-3ac6-45f7-9c9c-ea830db918c8",
+    "data": [
+      {
+        "text": "Do you have a certain suggestion?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "140dd118-e48c-4274-aca1-330e1bc51118",
+    "data": [
+      {
+        "text": "Do you have any recommendations?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f2eaaffa-c175-4d72-9168-b89ca39e9afa",
+    "data": [
+      {
+        "text": "Do you have any recommendations please?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "45f90c2a-9708-453f-83eb-b1eadba35036",
+    "data": [
+      {
+        "text": "Can you give me some suggestions?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0e0123f1-d8d3-4637-a367-14b6193eb85d",
+    "data": [
+      {
+        "text": "Are there any recommendations?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "d1486709-f905-4543-82d9-0e043c4dc54b",
+    "data": [
+      {
+        "text": "Can you recommend me something?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "d38c46aa-8edd-4415-8100-ee854eff6628",
+    "data": [
+      {
+        "text": "What would you suggest?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c04bab62-8355-4a02-a804-fd0508f80ea4",
+    "data": [
+      {
+        "text": "Do you have a recommendation maybe?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "6a1fef0b-3072-4e20-b5c8-5c162d9f9c54",
+    "data": [
+      {
+        "text": "What would you recommend?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c1baddb5-d66f-45b2-9d8e-0a45fdb23fb6",
+    "data": [
+      {
+        "text": "Do you have any suggestions?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "data": [
+      {
+        "text": "recommend me something",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "data": [
+      {
+        "text": "just give me something right",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

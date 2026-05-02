@@ -1,0 +1,9 @@
+{
+  "id": "a6c2629a-b930-4ad1-b639-db3253dbe0df",
+  "name": "recipe",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

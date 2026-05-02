@@ -1,0 +1,113 @@
+[
+  {
+    "value": "pork",
+    "synonyms": [
+      "pork"
+    ]
+  },
+  {
+    "value": "beef",
+    "synonyms": [
+      "beef"
+    ]
+  },
+  {
+    "value": "lamb",
+    "synonyms": [
+      "lamb"
+    ]
+  },
+  {
+    "value": "turkey",
+    "synonyms": [
+      "turkey"
+    ]
+  },
+  {
+    "value": "duck",
+    "synonyms": [
+      "duck"
+    ]
+  },
+  {
+    "value": "poultry",
+    "synonyms": [
+      "poultry"
+    ]
+  },
+  {
+    "value": "meat",
+    "synonyms": [
+      "meat"
+    ]
+  },
+  {
+    "value": "nonVegetarian",
+    "synonyms": [
+      "nonVegetarian",
+      "non vegetarian",
+      "not vegetarian"
+    ]
+  },
+  {
+    "value": "egg",
+    "synonyms": [
+      "egg",
+      "eggs"
+    ]
+  },
+  {
+    "value": "cheese",
+    "synonyms": [
+      "cheese"
+    ]
+  },
+  {
+    "value": "dairy",
+    "synonyms": [
+      "dairy"
+    ]
+  },
+  {
+    "value": "nonVegan",
+    "synonyms": [
+      "nonVegan",
+      "non vegan",
+      "not vegan"
+    ]
+  },
+  {
+    "value": "pasta",
+    "synonyms": [
+      "pasta"
+    ]
+  },
+  {
+    "value": "chicken",
+    "synonyms": [
+      "chicken"
+    ]
+  },
+  {
+    "value": "vegetable",
+    "synonyms": [
+      "vegetable",
+      "vegetables",
+      "veggies"
+    ]
+  },
+  {
+    "value": "fruit",
+    "synonyms": [
+      "fruit",
+      "fruits"
+    ]
+  },
+  {
+    "value": "fish",
+    "synonyms": [
+      "fish",
+      "Fish"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "25d29803-fa82-4371-9c7b-2ef7e5dd6c1c",
+  "name": "mealType",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

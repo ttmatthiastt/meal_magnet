@@ -1,0 +1,110 @@
+{
+  "id": "b8848f28-ed0f-4232-aecb-f51a5dd9ea54",
+  "name": "deleteFilterValue",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "deleteFilterValue",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "401df8c6-4a62-4256-af15-91e0030588e5",
+          "name": "ingredientDel",
+          "required": false,
+          "dataType": "@ingredient",
+          "value": "$ingredientDel",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "98b5ca44-ec70-4558-958a-745ce2432455",
+          "name": "cuisineDel",
+          "required": false,
+          "dataType": "@cuisine",
+          "value": "$cuisineDel",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "219ab284-e453-490a-b181-86d4acdb889c",
+          "name": "easyKeyWordDel",
+          "required": false,
+          "dataType": "@easyKeyWord",
+          "value": "$easyKeyWordDel",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "96532e26-0a3b-4901-b04a-024b5bcd257e",
+          "name": "mealTypeDel",
+          "required": false,
+          "dataType": "@mealType",
+          "value": "$mealTypeDel",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "8bc775a0-4d46-4d43-a1a3-5eca0fa594aa",
+          "name": "dietaryRestrictionDel",
+          "required": false,
+          "dataType": "@dietaryRestriction",
+          "value": "$dietaryRestrictionDel",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        },
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en-gb",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "48a1fd2d-177d-4402-8a07-cdcbfe91a91b",
+  "name": "duration",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": true
+}

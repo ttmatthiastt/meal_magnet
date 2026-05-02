@@ -1,0 +1,124 @@
+{
+  "id": "c0f4a322-8c08-4ce6-bdfa-e6a6fe11eadb",
+  "name": "addFilter",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "addFilter",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "d59be200-8b22-4095-a6ed-83479842462f",
+          "name": "easykeyword",
+          "required": false,
+          "dataType": "@easyKeyWord",
+          "value": "$easykeyword",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "2ec075b0-3dba-48c6-a0ad-862f65e31cb8",
+          "name": "ingredient",
+          "required": false,
+          "dataType": "@ingredient",
+          "value": "$ingredient",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "62621a5c-7244-4f4d-ae7a-0306816be3dd",
+          "name": "mealType",
+          "required": false,
+          "dataType": "@mealType",
+          "value": "$mealType",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "9dc9deaf-8b3f-42ac-b4ee-42412154e0ac",
+          "name": "cuisine",
+          "required": false,
+          "dataType": "@cuisine",
+          "value": "$cuisine",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "cbaa69d7-72f3-4717-b925-5ba68aafb3c3",
+          "name": "dietaryrestriction",
+          "required": false,
+          "dataType": "@dietaryRestriction",
+          "value": "$dietaryrestriction",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "d24dc7fc-0c85-4abd-b5e3-d489983a556e",
+          "name": "duration",
+          "required": false,
+          "dataType": "@duration",
+          "value": "$duration",
+          "defaultValue": "",
+          "isList": true,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        },
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en-gb",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

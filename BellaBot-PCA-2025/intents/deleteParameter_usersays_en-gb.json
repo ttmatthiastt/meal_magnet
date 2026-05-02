@@ -1,0 +1,683 @@
+[
+  {
+    "id": "96549cf7-a69c-4255-9f57-abe77c54b217",
+    "data": [
+      {
+        "text": "Get rid of the ",
+        "userDefined": false
+      },
+      {
+        "text": "dietary restriction",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      },
+      {
+        "text": ", ",
+        "userDefined": false
+      },
+      {
+        "text": "cuisine",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      },
+      {
+        "text": " and ",
+        "userDefined": false
+      },
+      {
+        "text": "servings",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": ".",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "02427068-c3e8-4c38-aaf6-23530ff98b81",
+    "data": [
+      {
+        "text": "Remove the ",
+        "userDefined": false
+      },
+      {
+        "text": "stpes",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      },
+      {
+        "text": " and ",
+        "userDefined": false
+      },
+      {
+        "text": "ingredient",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "098cf946-7b13-4187-9c17-5706d60f7d9b",
+    "data": [
+      {
+        "text": "I don\u0027t want the ",
+        "userDefined": false
+      },
+      {
+        "text": "ingredients",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter anymore",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "6e334ba7-c24d-4810-a37b-175116822cda",
+    "data": [
+      {
+        "text": "Please drop the ",
+        "userDefined": false
+      },
+      {
+        "text": "step",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " constraint",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "4d7e96d2-3758-4f62-8771-04b628c1ae5f",
+    "data": [
+      {
+        "text": "I don\u0027t want to do the ",
+        "userDefined": false
+      },
+      {
+        "text": "cuisine",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter anymore",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "94a59699-7a3c-479e-8045-392f74f0f2aa",
+    "data": [
+      {
+        "text": "Please delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "diet",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " requirement",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "185789e3-46e2-4ee0-a487-5a95320068a0",
+    "data": [
+      {
+        "text": "Please remove the ",
+        "userDefined": false
+      },
+      {
+        "text": "country",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "306deaa2-a127-4e91-948c-83922fd9b7a9",
+    "data": [
+      {
+        "text": "Remove the ",
+        "userDefined": false
+      },
+      {
+        "text": "amount of steps",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "48e72df8-cf55-4c1e-8408-0eedaa0ff56b",
+    "data": [
+      {
+        "text": "Remove the ",
+        "userDefined": false
+      },
+      {
+        "text": "steps",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "22cbaeba-783a-47c5-85e6-3ea12dfb0eb9",
+    "data": [
+      {
+        "text": "Forget about that ",
+        "userDefined": false
+      },
+      {
+        "text": "ingredient",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "070a57fd-90cb-4250-ac59-c3eb3a89de24",
+    "data": [
+      {
+        "text": "Can you please delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "amount of steps",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "2f152a1b-3b97-4d5f-b42a-c28103b43745",
+    "data": [
+      {
+        "text": "Can you delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "dietary restriction",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "d849d094-266f-4ff2-bb1f-753f8635ead7",
+    "data": [
+      {
+        "text": "Please delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "origin",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "8950c6e4-eda8-4236-b573-6183c4328bba",
+    "data": [
+      {
+        "text": "Delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "type of ingredient",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "83ab5953-eead-4b97-83a9-e5fbe215924f",
+    "data": [
+      {
+        "text": "Could you delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "diet",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " constraint?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "2280af1c-fd0f-4abb-ac0c-436b94273056",
+    "data": [
+      {
+        "text": "Could you maybe delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "type of meal",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "a593656a-9b3c-47e7-86f7-d6ba418ad1ac",
+    "data": [
+      {
+        "text": "Forget about the ",
+        "userDefined": false
+      },
+      {
+        "text": "time",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "55a2b846-eca9-44f4-abbc-ffef2a7bb461",
+    "data": [
+      {
+        "text": "Don\u0027t apply the ",
+        "userDefined": false
+      },
+      {
+        "text": "steps",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "4427436a-af89-4e74-8f67-6452798bf4d2",
+    "data": [
+      {
+        "text": "Do not apply the ",
+        "userDefined": false
+      },
+      {
+        "text": "cooking time",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "b7d496b9-b7c7-44cf-9072-48ac1c273404",
+    "data": [
+      {
+        "text": "Could you drop the ",
+        "userDefined": false
+      },
+      {
+        "text": "type of meal",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "e60c71aa-d537-4f3d-9336-bff417dd3e4f",
+    "data": [
+      {
+        "text": "Don\u0027t apply the ",
+        "userDefined": false
+      },
+      {
+        "text": "continent",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "c3c28a94-a370-4dfd-956c-03c8f5455a8c",
+    "data": [
+      {
+        "text": "Don\u0027t do the ",
+        "userDefined": false
+      },
+      {
+        "text": "quick",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "9c1c725a-75e5-45d2-ae8e-543683a68c8b",
+    "data": [
+      {
+        "text": "I want to remove the ",
+        "userDefined": false
+      },
+      {
+        "text": "meal type",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "86ef75a1-ef42-4f3d-a490-bf1d72bfc3cb",
+    "data": [
+      {
+        "text": "Do not apply the ",
+        "userDefined": false
+      },
+      {
+        "text": "difficulty",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter please",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "0e6ccd22-5164-4b07-ae9a-9480ce38381d",
+    "data": [
+      {
+        "text": "Forget about the ",
+        "userDefined": false
+      },
+      {
+        "text": "ingredient",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "9c989810-9317-46e2-9be6-1e84a89f0389",
+    "data": [
+      {
+        "text": "I\u0027d like to delete the ",
+        "userDefined": false
+      },
+      {
+        "text": "easyness",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": false
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "caa58fc6-b06b-4158-aae6-81dc630719ea",
+    "data": [
+      {
+        "text": "Nevermind the ",
+        "userDefined": false
+      },
+      {
+        "text": "cuisine",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "f9b9d5a8-384d-4f74-af11-a1cd023c1e86",
+    "data": [
+      {
+        "text": "I\u0027d like to remove the ",
+        "userDefined": false
+      },
+      {
+        "text": "easy",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      },
+      {
+        "text": " filter",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  },
+  {
+    "id": "d29b3ace-0d3c-47a6-8433-d07640f6d35c",
+    "data": [
+      {
+        "text": "Can the ",
+        "userDefined": false
+      },
+      {
+        "text": "ingredient",
+        "meta": "@filterType",
+        "alias": "filterType",
+        "userDefined": true
+      },
+      {
+        "text": " filter be removed?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en-gb",
+    "updated": 0
+  }
+]
